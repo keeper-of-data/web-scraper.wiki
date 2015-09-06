@@ -1,0 +1,1 @@
+Visit The original post to get the instructions: [Using wkhtmltopdf without X server](https://github.com/JazzCore/python-pdfkit/wiki/Using-wkhtmltopdf-without-X-server)
